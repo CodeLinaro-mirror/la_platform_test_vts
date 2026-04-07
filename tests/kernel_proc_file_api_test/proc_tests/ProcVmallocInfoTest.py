@@ -24,13 +24,13 @@ class ProcVmallocInfoTest(KernelProcFileTestBase.KernelProcFileTestBase):
     start = 'lines'
 
     def t_CALLER(self, t):
-        '[^ ^\t^\n^-^=^+^/]+\+0x[a-f0-9]+/0x[a-f0-9]+'
+        r'[^ ^\t^\n^-^=^+^/]+\+0x[a-f0-9]+/0x[a-f0-9]+'
         t.value = t.value.split('+')
         return t
 
     t_PAGES = literal_token('pages')
     t_IOREMAP = literal_token('ioremap')
-    t_MODULE = literal_token('\[[^\n^\0]*\]')
+    t_MODULE = literal_token(r'\[[^\n^\0]*\]')
     t_VMALLOC = literal_token('vmalloc')
     t_VMAP = literal_token('vmap')
     t_USER = literal_token('user')

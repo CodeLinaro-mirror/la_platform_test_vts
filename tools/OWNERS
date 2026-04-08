@@ -1,3 +1,6 @@
 #  Test Harness Team Approvers
 dshi@google.com
 guangzhu@google.com
+
+# File Specific Approvers
+per-file high-roi-*.xml = luciali@google.com

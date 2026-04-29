@@ -312,6 +312,8 @@ public class VulkanTest extends BaseHostJUnit4Test {
     @Test
     public void checkSkiaVulkanSupport() throws Exception {
         assumeTrue(mustChipsetMeetGrfRequirement(getDevice(), Build.VENDOR_24Q2));
+        assumeFalse(
+                "Exclude new graphics requirements for Watch", FeatureUtil.isWatch(getDevice()));
 
         final String gfxinfo = getDevice().executeShellCommand("dumpsys gfxinfo");
         assertNotNull(gfxinfo);
@@ -347,6 +349,8 @@ public class VulkanTest extends BaseHostJUnit4Test {
     public void checkAndroidBaselineProfile2022Support() throws Exception {
         assumeTrue(mustChipsetMeetGrfRequirement(getDevice(), Build.VENDOR_24Q2));
         assumeFalse("Exclude new graphics requirements for TV", FeatureUtil.isTV(getDevice()));
+        assumeFalse(
+                "Exclude new graphics requirements for Watch", FeatureUtil.isWatch(getDevice()));
 
         boolean hasOnlyCpuDevice = true;
         for (JSONObject device : mVulkanDevices) {

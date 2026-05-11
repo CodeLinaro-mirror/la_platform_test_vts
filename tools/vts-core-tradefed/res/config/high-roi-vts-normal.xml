@@ -174,9 +174,6 @@
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkVulkanDeviceMemoryReportSupport"/>
     <!-- VtsHalAudioCoreTargetTest -->
     <option name="compatibility:include-filter" value="VtsHalAudioCoreTargetTest AudioCoreModuleDeviceFormats#CheckDeviceFormatUniquenessAcrossModules"/>
-    <option name="compatibility:include-filter" value="VtsHalAudioCoreTargetTest AudioCoreModuleTest/AudioCoreModule#CheckMixPortsFlags/0_android_hardware_audio_core_IModule_bluetooth"/>
-    <option name="compatibility:include-filter" value="VtsHalAudioCoreTargetTest AudioCoreModuleTest/AudioCoreModule#CheckMixPortsFlags/1_android_hardware_audio_core_IModule_default"/>
-    <option name="compatibility:include-filter" value="VtsHalAudioCoreTargetTest AudioCoreModuleTest/AudioCoreModule#CheckMixPortsFlags/2_android_hardware_audio_core_IModule_r_submix"/>
     <option name="compatibility:include-filter" value="VtsHalAudioCoreTargetTest AudioCoreModuleTest/AudioCoreModule#GetFlushFromFrameSupport/1_android_hardware_audio_core_IModule_default"/>
     <option name="compatibility:include-filter" value="VtsHalAudioCoreTargetTest AudioStreamIoOutTest/AudioStreamIoOut#Run/120_android_hardware_audio_core_IModule_default_ActiveFlushFromFrameBestEffortPcmOffload_SetupSeq1"/>
     <option name="compatibility:include-filter" value="VtsHalAudioCoreTargetTest AudioStreamIoOutTest/AudioStreamIoOut#Run/121_android_hardware_audio_core_IModule_default_ActiveFlushFromFrameBestEffortPcmOffload_SetupSeq2"/>

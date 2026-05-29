@@ -38,7 +38,6 @@ tradefed_binary_host {
     version: "17.1_r1",
     static_libs: [
         "vts-core-tradefed-harness",
-        "cts-tradefed-harness",
     ],
     required: ["compatibility-host-util"],
 }

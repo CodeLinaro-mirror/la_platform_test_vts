@@ -125,13 +125,7 @@ public class VulkanTest extends BaseHostJUnit4Test {
 
         assertTrue(mVulkanDevices.length > 0);
 
-        int bestApiVersion = 0;
-        for (JSONObject device : mVulkanDevices) {
-            final int apiVersion = device.getJSONObject("properties").getInt("apiVersion");
-            if (bestApiVersion < apiVersion) {
-                bestApiVersion = apiVersion;
-            }
-        }
+        int bestApiVersion = getBestApiVersion();
         assertTrue("Supported Vulkan version must be at least 1.1",
                 bestApiVersion >= VULKAN_1_1_API_VERSION);
     }
@@ -158,13 +152,7 @@ public class VulkanTest extends BaseHostJUnit4Test {
 
         assertTrue(mVulkanDevices.length > 0);
 
-        int bestApiVersion = 0;
-        for (JSONObject device : mVulkanDevices) {
-            final int apiVersion = device.getJSONObject("properties").getInt("apiVersion");
-            if (bestApiVersion < apiVersion) {
-                bestApiVersion = apiVersion;
-            }
-        }
+        int bestApiVersion = getBestApiVersion();
         assertTrue("Supported Vulkan version must be at least 1.3",
                 bestApiVersion >= VULKAN_1_3_API_VERSION);
     }
@@ -178,29 +166,10 @@ public class VulkanTest extends BaseHostJUnit4Test {
         // Only test for new SoCs that are Q and above.
         assumeTrue("Test does not apply for SoCs released before Q",
                 PropertyUtil.getVsrApiLevel(getDevice()) >= Build.QT);
+        assumeTrue("Test only applies if a device supports Vulkan", mVulkanDevices.length > 0);
+        assumeTrue("Test does not apply for devices with Vulkan on GPU", hasOnlyCpuDevices());
 
-        if (mVulkanDevices.length == 0) {
-            return;
-        }
-
-        boolean hasOnlyCpuDevice = true;
-        int bestApiVersion = 0;
-        for (JSONObject device : mVulkanDevices) {
-            if (device.getJSONObject("properties").getInt("deviceType")
-                    != VK_PHYSICAL_DEVICE_TYPE_CPU) {
-                hasOnlyCpuDevice = false;
-            } else {
-                final int apiVersion = device.getJSONObject("properties").getInt("apiVersion");
-                if (bestApiVersion < apiVersion) {
-                    bestApiVersion = apiVersion;
-                }
-            }
-        }
-
-        if (!hasOnlyCpuDevice) {
-            return;
-        }
-
+        final int bestApiVersion = getBestApiVersion();
         final int advertisedApiVersion =
                 Integer.parseInt(getDevice().getProperty("ro.cpuvulkan.version"));
         assertEquals("Advertised CPU Vulkan api version " + advertisedApiVersion
@@ -351,21 +320,10 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeFalse("Exclude new graphics requirements for TV", FeatureUtil.isTV(getDevice()));
         assumeFalse(
                 "Exclude new graphics requirements for Watch", FeatureUtil.isWatch(getDevice()));
+        assumeFalse("CPU-only devices are exempt from profile requirements", hasOnlyCpuDevices());
 
-        boolean hasOnlyCpuDevice = true;
-        for (JSONObject device : mVulkanDevices) {
-            if (device.getJSONObject("properties").getInt("deviceType")
-                    != VK_PHYSICAL_DEVICE_TYPE_CPU) {
-                hasOnlyCpuDevice = false;
-            }
-        }
-
-        if (hasOnlyCpuDevice) {
-            return;
-        }
-
-        String supported = mVulkanProfiles.getString("VP_ANDROID_baseline_2022");
-        assertEquals("This SoC must support VP_ANDROID_baseline_2022.", "SUPPORTED", supported);
+        assertTrue("This SoC must support VP_ANDROID_baseline_2022.",
+                isProfileSupported("VP_ANDROID_baseline_2022"));
     }
 
     /**
@@ -378,21 +336,10 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeFalse("Exclude new graphics requirements for TV", FeatureUtil.isTV(getDevice()));
         assumeFalse(
                 "Exclude new graphics requirements for Watch", FeatureUtil.isWatch(getDevice()));
+        assumeFalse("CPU-only devices are exempt from profile requirements", hasOnlyCpuDevices());
 
-        boolean hasOnlyCpuDevice = true;
-        for (JSONObject device : mVulkanDevices) {
-            if (device.getJSONObject("properties").getInt("deviceType")
-                    != VK_PHYSICAL_DEVICE_TYPE_CPU) {
-                hasOnlyCpuDevice = false;
-            }
-        }
-
-        if (hasOnlyCpuDevice) {
-            return;
-        }
-
-        String supported = mVulkanProfiles.getString("VP_ANDROID_15_minimums");
-        assertEquals("This SoC must support VP_ANDROID_15_minimums.", "SUPPORTED", supported);
+        assertTrue("This SoC must support VP_ANDROID_15_minimums.",
+                isProfileSupported("VP_ANDROID_15_minimums"));
     }
 
     /**
@@ -405,21 +352,10 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeFalse("Exclude new graphics requirements for TV", FeatureUtil.isTV(getDevice()));
         assumeFalse(
                 "Exclude new graphics requirements for Watch", FeatureUtil.isWatch(getDevice()));
+        assumeFalse("CPU-only devices are exempt from profile requirements", hasOnlyCpuDevices());
 
-        boolean hasOnlyCpuDevice = true;
-        for (JSONObject device : mVulkanDevices) {
-            if (device.getJSONObject("properties").getInt("deviceType")
-                    != VK_PHYSICAL_DEVICE_TYPE_CPU) {
-                hasOnlyCpuDevice = false;
-            }
-        }
-
-        if (hasOnlyCpuDevice) {
-            return;
-        }
-
-        String supported = mVulkanProfiles.getString("VP_ANDROID_16_minimums");
-        assertEquals("This SoC must support VP_ANDROID_16_minimums.", "SUPPORTED", supported);
+        assertTrue("This SoC must support VP_ANDROID_16_minimums.",
+                isProfileSupported("VP_ANDROID_16_minimums"));
     }
 
     /**
@@ -432,8 +368,8 @@ public class VulkanTest extends BaseHostJUnit4Test {
     @Test
     public void checkProtectedMemorySupport() throws Exception {
         final int apiLevel = PropertyUtil.getVendorApiLevel(getDevice());
-
         final boolean allowSoftFailure = apiLevel <= Build.VENDOR_25Q2;
+
         assumeFalse("Exclude new graphics requirements for TV", FeatureUtil.isTV(getDevice()));
 
         assertTrue(mVulkanDevices.length > 0);
@@ -466,8 +402,8 @@ public class VulkanTest extends BaseHostJUnit4Test {
     @Test
     public void checkGlobalPrioritySupport() throws Exception {
         final int apiLevel = PropertyUtil.getVendorApiLevel(getDevice());
-
         final boolean allowSoftFailure = apiLevel <= Build.VENDOR_25Q2;
+
         assumeFalse("Exclude new graphics requirements for TV", FeatureUtil.isTV(getDevice()));
 
         assertTrue(mVulkanDevices.length > 0);
@@ -574,23 +510,11 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeTrue(mustMeetFirstApiLevel33OrHigher());
         assumeTrue("Include new graphics requirements only for handheld and PC devices",
                 isHandheld(getDevice()) || isPC(getDevice()));
-
-        boolean hasOnlyCpuDevice = true;
-        for (JSONObject device : mVulkanDevices) {
-            if (device.getJSONObject("properties").getInt("deviceType")
-                    != VK_PHYSICAL_DEVICE_TYPE_CPU) {
-                hasOnlyCpuDevice = false;
-            }
-        }
-
-        if (hasOnlyCpuDevice) {
-            return; // CPU-only devices are exempt from profile requirements.
-        }
+        assumeFalse("CPU-only devices are exempt from profile requirements", hasOnlyCpuDevices());
 
         // Check for Vulkan Profiles for Android 17 (VRA17) support.
-        String androidSupported = mVulkanProfiles.getString("VP_ANDROID_17_requirements");
-        assertEquals(
-                "This SoC must support VP_ANDROID_17_requirements.", "SUPPORTED", androidSupported);
+        assertTrue("This SoC must support VP_ANDROID_17_requirements.",
+                isProfileSupported("VP_ANDROID_17_requirements"));
     }
 
     /**
@@ -605,23 +529,11 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeTrue(mustMeetFirstApiLevel33OrHigher());
         assumeTrue("Include new graphics requirements only for handheld and PC devices",
                 isHandheld(getDevice()) || isPC(getDevice()));
-
-        boolean hasOnlyCpuDevice = true;
-        for (JSONObject device : mVulkanDevices) {
-            if (device.getJSONObject("properties").getInt("deviceType")
-                    != VK_PHYSICAL_DEVICE_TYPE_CPU) {
-                hasOnlyCpuDevice = false;
-            }
-        }
-
-        if (hasOnlyCpuDevice) {
-            return; // CPU-only devices are exempt from profile requirements.
-        }
+        assumeFalse("CPU-only devices are exempt from profile requirements", hasOnlyCpuDevices());
 
         // Check for Android Vulkan Profile 2025 (AVP 2025) support.
-        String vulkanProfileSupported = mVulkanProfiles.getString("VP_ANDROID_vulkan_profile_2025");
-        assertEquals("This SoC must support VP_ANDROID_vulkan_profile_2025.", "SUPPORTED",
-                vulkanProfileSupported);
+        assertTrue("This SoC must support VP_ANDROID_vulkan_profile_2025.",
+                isProfileSupported("VP_ANDROID_vulkan_profile_2025"));
     }
 
     /**
@@ -655,5 +567,30 @@ public class VulkanTest extends BaseHostJUnit4Test {
     private boolean mustMeetFirstApiLevel37OrHigher() throws Exception {
         long firstApiLevel = getDevice().getIntProperty("ro.product.first_api_level", 0);
         return firstApiLevel >= Build.CB;
+    }
+
+    private boolean hasOnlyCpuDevices() throws Exception {
+        for (JSONObject device : mVulkanDevices) {
+            if (device.getJSONObject("properties").getInt("deviceType")
+                    != VK_PHYSICAL_DEVICE_TYPE_CPU) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    private boolean isProfileSupported(String profileName) throws Exception {
+        return "SUPPORTED".equals(mVulkanProfiles.getString(profileName));
+    }
+
+    private int getBestApiVersion() throws Exception {
+        int bestApiVersion = 0;
+        for (JSONObject device : mVulkanDevices) {
+            final int apiVersion = device.getJSONObject("properties").getInt("apiVersion");
+            if (bestApiVersion < apiVersion) {
+                bestApiVersion = apiVersion;
+            }
+        }
+        return bestApiVersion;
     }
 }

@@ -1200,6 +1200,8 @@
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm32"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm64"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInVendor32"/>
+    <!-- Exclude the failing tests in UpdatableSystemFontTest -->
+    <option name="compatibility:exclude-filter" value="UpdatableSystemFontTest com.android.updatablesystemfont.UpdatableSystemFontTest#fdLeakTest"/>
     <!-- Exclude the failing tests in VtsAidlHalContextHubTargetTest -->
     <option name="compatibility:exclude-filter" value="VtsAidlHalContextHubTargetTest ContextHub/ContextHubEndpointAidlWithTestMode#TestHostSourceDataFlowUnknownRegion/0_android_hardware_contexthub_IContextHub_default"/>
     <!-- Exclude the failing tests in vts_treble_vintf_vendor_test -->

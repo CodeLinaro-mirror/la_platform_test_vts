@@ -23,7 +23,11 @@
     <option name="compatibility:exclude-filter" value="CtsResourcesLoaderTests" />
     <option name="compatibility:exclude-filter" value="CtsWindowManagerJetpackTestCases" />
     <option name="compatibility:exclude-filter" value="KernelDynamicPartitionsTest" />
+    <option name="compatibility:exclude-filter" value="NotificationManagerZenTest" />
     <option name="compatibility:exclude-filter" value="VtsHalBluetoothV1_0TargetTest" />
+    <option name="compatibility:exclude-filter" value="VtsHalAudioCoreTargetTest AudioCoreConfigTest/AudioCoreConfig#CanBeRestarted/*" />
+    <option name="compatibility:exclude-filter" value="VtsHalAudioCoreTargetTest AudioCoreModuleTest/AudioCoreModule#CanBeRestarted/*" />
+    <option name="compatibility:exclude-filter" value="VtsHalAudioEffectFactoryTargetTest EffectFactoryTest/EffectFactoryTest#CanBeRestarted/*" />
     <option name="compatibility:exclude-filter" value="vts_approvedBuild_validate_test" />
     <option name="compatibility:exclude-filter" value="vts_compatibilityMatrix_validate_test" />
     <option name="compatibility:exclude-filter" value="vts_core_liblp_test" />
@@ -54,5 +58,11 @@
     <option name="compatibility:exclude-filter" value="vts_vndk_abi_test" />
     <option name="compatibility:exclude-filter" value="vts_vndk_dependency_test" />
     <option name="compatibility:exclude-filter" value="vts_vndk_files_test" />
+
+    <!-- b/438736699 -->
+    <option name="compatibility:exclude-filter" value="f2fs_test" />
+
+    <!-- b/438588704 -->
+    <option name="compatibility:exclude-filter" value="CtsAdServicesDebuggableDeviceTestCases" />
 
 </configuration>

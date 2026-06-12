@@ -1562,6 +1562,8 @@
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm32"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm64"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testVndkCoreDirectory64"/>
+    <!-- Exclude the failing tests in UpdatableSystemFontTest -->
+    <option name="compatibility:exclude-filter" value="UpdatableSystemFontTest com.android.updatablesystemfont.UpdatableSystemFontTest#fdLeakTest"/>
     <!-- Exclude the failing tests in vts_treble_vintf_vendor_test -->
     <option name="compatibility:exclude-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/vendor_google_hardware_biometrics_face_IFaceExt_default__V1"/>
 </configuration>

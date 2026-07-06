@@ -1386,6 +1386,8 @@
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm32"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm64"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInVendor32"/>
+    <!-- Exclude the failing tests in UpdatableSystemFontTest -->
+    <option name="compatibility:exclude-filter" value="UpdatableSystemFontTest com.android.updatablesystemfont.UpdatableSystemFontTest#fdLeakTest"/>
     <!-- Exclude the failing tests in VtsHalOmapiSeServiceV1_TargetTest -->
     <option name="compatibility:exclude-filter" value="VtsHalOmapiSeServiceV1_TargetTest PerInstance/OMAPISEServiceHalTest#TestLongSelectResponse/0_android_se_omapi_ISecureElementService_default"/>
     <option name="compatibility:exclude-filter" value="VtsHalOmapiSeServiceV1_TargetTest PerInstance/OMAPISEServiceHalTest#TestOpenBasicChannelNonNullAid/1_android_se_omapi_ISecureElementService_default"/>

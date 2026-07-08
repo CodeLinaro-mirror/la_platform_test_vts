@@ -37,4 +37,7 @@
     <!-- b/366152596: Exclude useAfterClose test cases -->
     <option name="compatibility:exclude-filter" value="VtsHalAudioEffectV* *UseAfterClose_1*"/>
 
+    <!-- b/495604417: Exclude NPU IScheduling tests due to issues with GSI -->
+    <option name="compatibility:exclude-filter" value="VtsHalNpuSchedulingTargetTest *RunInference*"/>
+
 </configuration>

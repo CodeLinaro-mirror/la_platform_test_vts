@@ -17,8 +17,6 @@
     <include name="vts"/>
     <!-- AngleAllowlistTraceTest -->
     <option name="compatibility:include-filter" value="AngleAllowlistTraceTest com.google.android.angleallowlists.vts.AngleAllowlistTraceTest#testAngleTraces"/>
-    <!-- EmulatorBootSanityTester -->
-    <option name="compatibility:include-filter" value="EmulatorBootSanityTester com.android.goldfish.test.boot.sanity.BasicCheck#test_Launcher"/>
     <!-- FirmwareBootHeaderVerification -->
     <option name="compatibility:include-filter" value="FirmwareBootHeaderVerification com.android.tests.firmware.FirmwareBootHeaderVerification#testBootImageHeader"/>
     <!-- FirmwareDtboVerification -->
@@ -38,12 +36,10 @@
     <!-- KernelSelinuxFileApiTest -->
     <option name="compatibility:include-filter" value="KernelSelinuxFileApiTest com.android.tests.selinux.KernelSelinuxFileApiTest#testSelinuxCheckReqProt"/>
     <!-- MicrodroidHostTestCases.VTS -->
-    <option name="compatibility:include-filter" value="MicrodroidHostTestCases.VTS com.android.microdroid.test.MicrodroidHostTests#DowngradedPackageIsRejectedProtectedVm"/>
     <option name="compatibility:include-filter" value="MicrodroidHostTestCases.VTS com.android.microdroid.test.MicrodroidHostTests#UpgradedPackageIsAcceptedWithSecretkeeper"/>
     <!-- MicrodroidTestApp.VTS -->
     <option name="compatibility:include-filter" value="MicrodroidTestApp.VTS com.android.microdroid.test.MicrodroidCapabilitiesTest#avfIsRequired"/>
     <option name="compatibility:include-filter" value="MicrodroidTestApp.VTS com.android.microdroid.test.MicrodroidTests#bootFailsWithCustomVendorPartitionForPvm[protectedVm=true,os=microdroid]"/>
-    <option name="compatibility:include-filter" value="MicrodroidTestApp.VTS com.android.microdroid.test.MicrodroidTests#vmAttestationWhenRemoteAttestationIsNotSupported[protectedVm=true,os=microdroid]"/>
     <!-- SuspendSepolicyTests -->
     <option name="compatibility:include-filter" value="SuspendSepolicyTests SuspendSepolicyTests#SuspendSepolicyTests"/>
     <!-- UpdatableSystemFontTest -->
@@ -73,9 +69,6 @@
     <option name="compatibility:include-filter" value="Vts16KPageSizeTest Vts16KPageSizeTest#DeviceOption16KBEnabled"/>
     <!-- VtsAidlAuthGraphSessionTest -->
     <option name="compatibility:include-filter" value="VtsAidlAuthGraphSessionTest VtsAidlAuthGraphSessionTest#test_fresh_nonces/nonsecure"/>
-    <option name="compatibility:include-filter" value="VtsAidlAuthGraphSessionTest VtsAidlAuthGraphSessionTest#test_mainline/nonsecure"/>
-    <option name="compatibility:include-filter" value="VtsAidlAuthGraphSessionTest VtsAidlAuthGraphSessionTest#test_parallel_sink/nonsecure"/>
-    <option name="compatibility:include-filter" value="VtsAidlAuthGraphSessionTest VtsAidlAuthGraphSessionTest#test_parallel_source/nonsecure"/>
     <!-- VtsAidlAuthMgrNonExistentTest -->
     <option name="compatibility:include-filter" value="VtsAidlAuthMgrNonExistentTest VtsAidlAuthMgrNonExistentTest#test_authmgr_non_existence"/>
     <!-- VtsAidlHalCameraProvider_TargetTest -->
@@ -116,7 +109,6 @@
     <option name="compatibility:include-filter" value="VtsAidlKeyMintTargetTest PerInstance/NewKeyGenerationTest#Rsa/1_android_hardware_security_keymint_IKeyMintDevice_strongbox"/>
     <!-- VtsAidlSecureClockTargetTest -->
     <option name="compatibility:include-filter" value="VtsAidlSecureClockTargetTest VtsAidlSecureClockTargetTest#mac_changes_on_changing_timestamp/default"/>
-    <option name="compatibility:include-filter" value="VtsAidlSecureClockTargetTest VtsAidlSecureClockTargetTest#test_creation/default"/>
     <!-- VtsAidlUsbHostTest -->
     <option name="compatibility:include-filter" value="VtsAidlUsbHostTest com.android.tests.usbport.VtsAidlUsbHostTest#testAoaControlDirectoryExists"/>
     <option name="compatibility:include-filter" value="VtsAidlUsbHostTest com.android.tests.usbport.VtsAidlUsbHostTest#testAoaDirectoryExists"/>
@@ -141,7 +133,6 @@
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.OpenGlEsTest#checkOpenGlEsDeqpLevelIsHighEnough"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkAndroidBaselineProfile2022Support"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkCpuVulkanRequirements"/>
-    <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkGlobalPrioritySupport"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkProtectedMemorySupport"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkSkiaREVulkanSupportHandheld"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkSkiaVulkanSupport"/>
@@ -149,6 +140,7 @@
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkVpAndroid16MinimumsSupport"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkVpAndroid17RequirementsSupport"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkVulkan1_3Requirements"/>
+    <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkVulkan1_4Requirements"/>
     <option name="compatibility:include-filter" value="VtsGpuTests com.android.gpu.vts.VulkanTest#checkVulkanDeviceMemoryReportSupport"/>
     <!-- VtsHalAECTargetTest -->
     <option name="compatibility:include-filter" value="VtsHalAECTargetTest AidlTestHelper#CheckNoUnimplementedInterfaces"/>
@@ -183,8 +175,6 @@
     <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderA2dpDecodingHardwareAidl#OpenA2dpDecodingHardwareProvider/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
     <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderA2dpEncodingHardwareAidl#OpenA2dpEncodingHardwareProvider/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
     <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderFactoryAidl#OpenProviderAndCheckCapabilitiesBySession/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
-    <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderLeAudioBroadcastInputHardwareAidl#OpenLeAudioOutputHardwareProvider/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
-    <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderLeAudioBroadcastInputHardwareAidl#StartAndEndLeAudioBroadcastSessionWithPossibleBroadcastConfigFromProviderInfo/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
     <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderLeAudioInputHardwareAidl#GetAseConfiguration_Multidirectional/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
     <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderLeAudioInputHardwareAidl#GetQoSConfiguration/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
     <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderLeAudioOutputHardwareAidl#GetAseConfiguration_Multidirectional/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
@@ -196,6 +186,8 @@
     <option name="compatibility:include-filter" value="VtsHalBluetoothAudioTargetTest PerInstance/BluetoothAudioProviderLeAudioOutputHardwareAidl#GetQoSConfiguration_Multidirectional/0_android_hardware_bluetooth_audio_IBluetoothAudioProviderFactory_default"/>
     <!-- VtsHalBluetoothRangingTargetTest -->
     <option name="compatibility:include-filter" value="VtsHalBluetoothRangingTargetTest PerInstance/BluetoothRangingTest#WriteProcedureData/0_android_hardware_bluetooth_ranging_IBluetoothChannelSounding_default"/>
+    <!-- VtsHalBluetoothSocketTargetTest -->
+    <option name="compatibility:include-filter" value="VtsHalBluetoothSocketTargetTest PerInstance/BluetoothSocketTest#Opened/0_android_hardware_bluetooth_socket_IBluetoothSocket_lpp"/>
     <!-- VtsHalBluetoothTargetTest -->
     <option name="compatibility:include-filter" value="VtsHalBluetoothTargetTest PerInstance/BluetoothAidlTest#CallInitializeTwice/0_android_hardware_bluetooth_IBluetoothHci_default"/>
     <option name="compatibility:include-filter" value="VtsHalBluetoothTargetTest PerInstance/BluetoothAidlTest#HciVersionTest/0_android_hardware_bluetooth_IBluetoothHci_default"/>
@@ -380,6 +372,8 @@
     <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlCommandV4Test#setDisplayPictureProfileId_success/0_android_hardware_graphics_composer3_IComposer_default"/>
     <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlCommandV4Test#setLayerPictureProfileId_failsWithTooManyProfiles/0_android_hardware_graphics_composer3_IComposer_default"/>
     <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlCommandV4Test#setLayerPictureProfileId_success/0_android_hardware_graphics_composer3_IComposer_default"/>
+    <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlCommandV5Test#SetActiveConfigDisplayCommand_BadConfig/0_android_hardware_graphics_composer3_IComposer_default"/>
+    <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlCommandV6Test#SetVsyncId/0_android_hardware_graphics_composer3_IComposer_default"/>
     <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlTest#BootDisplayConfig_Unsupported/0_android_hardware_graphics_composer3_IComposer_default"/>
     <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlTest#CheckConfigsAreValid/0_android_hardware_graphics_composer3_IComposer_default"/>
     <option name="compatibility:include-filter" value="VtsHalGraphicsComposer3_TargetTest PerInstance/GraphicsComposerAidlTest#ClearBootDisplayConfig/0_android_hardware_graphics_composer3_IComposer_default"/>
@@ -534,99 +528,152 @@
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_aac_decoder_2147483648_0_273"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_aac_decoder_2147483648_0_278"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_0_187"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_0_272"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_0_277"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_0_282"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_1_185"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_1_270"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_1_275"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_0_1_280"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2147483648_0_188"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2147483648_0_273"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2147483648_0_278"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2147483648_0_283"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_0_189"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_0_274"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_0_279"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_0_284"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_1_186"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_1_271"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_1_276"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_flac_decoder_2_1_281"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_0_192"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_0_252"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_0_277"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_0_282"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_0_287"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_1_190"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_1_250"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_1_275"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_1_280"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_0_1_285"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2147483648_0_193"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2147483648_0_253"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2147483648_0_278"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2147483648_0_283"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2147483648_0_288"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_0_194"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_0_254"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_0_279"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_0_284"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_0_289"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_1_191"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_1_251"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_1_276"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_1_281"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_mp3_decoder_2_1_286"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_0_0_257"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_0_0_287"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_0_1_255"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_0_1_285"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_2147483648_0_258"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_2147483648_0_288"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_2_0_259"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_2_0_289"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_2_1_256"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/__ApexCodecs___c2_android_inproc_opus_decoder_2_1_286"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/software_c2_android_iamf_decoder_2_0_114"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/software_c2_android_iamf_decoder_2_1_111"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest NonStdInputs/Codec2ComponentInputTests#InputBufferTest/software_c2_android_iamf_decoder_2_1_171"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Config/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateResetConfig/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#CreateStopConfig/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#EmptyFlush/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleRelease/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#MultipleStartStopReset/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#QueueEmptyWork/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_aac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_aac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_flac_decoder_37"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_flac_decoder_54"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_flac_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_flac_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_mp3_decoder_38"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_mp3_decoder_50"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_mp3_decoder_55"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_mp3_decoder_56"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_mp3_decoder_57"/>
+    <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_opus_decoder_51"/>
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetComponentTest PerInstance/Codec2ComponentHidlTest#Timeout/__ApexCodecs___c2_android_inproc_opus_decoder_57"/>
     <!-- VtsHalMediaC2V1_0TargetMasterTest -->
     <option name="compatibility:include-filter" value="VtsHalMediaC2V1_0TargetMasterTest PerInstance/Codec2MasterHalTest#ListComponents/0_default"/>
@@ -662,7 +709,6 @@
     <option name="compatibility:include-filter" value="VtsHalUsbGadgetV2_0HostTest com.android.tests.usbgadget.VtsHalUsbGadgetV2_0HostTest#testAndroidNcm"/>
     <option name="compatibility:include-filter" value="VtsHalUsbGadgetV2_0HostTest com.android.tests.usbgadget.VtsHalUsbGadgetV2_0HostTest#testAndroidUSB"/>
     <option name="compatibility:include-filter" value="VtsHalUsbGadgetV2_0HostTest com.android.tests.usbgadget.VtsHalUsbGadgetV2_0HostTest#testMtp"/>
-    <option name="compatibility:include-filter" value="VtsHalUsbGadgetV2_0HostTest com.android.tests.usbgadget.VtsHalUsbGadgetV2_0HostTest#testMtpFunctional"/>
     <!-- VtsHalVibratorManagerTargetTest -->
     <option name="compatibility:include-filter" value="VtsHalVibratorManagerTargetTest VibratorManager/VibratorManagerAidl#ContextAwareVibrationCapabilityVersionCheck/0_android_hardware_vibrator_IVibratorManager_default"/>
     <option name="compatibility:include-filter" value="VtsHalVibratorManagerTargetTest VibratorManager/VibratorManagerAidl#SetVibrationMetadataInvalidMetadata/0_android_hardware_vibrator_IVibratorManager_default"/>
@@ -696,8 +742,8 @@
     <option name="compatibility:include-filter" value="VtsHalWifiStaIfaceTargetTest WifiTest/WifiStaIfaceAidlTest#CheckApfIsSupported/0_android_hardware_wifi_IWifi_default"/>
     <option name="compatibility:include-filter" value="VtsHalWifiStaIfaceTargetTest WifiTest/WifiStaIfaceAidlTest#GetBackgroundScanCapabilities/0_android_hardware_wifi_IWifi_default"/>
     <option name="compatibility:include-filter" value="VtsHalWifiStaIfaceTargetTest WifiTest/WifiStaIfaceAidlTest#GetFactoryMacAddress/0_android_hardware_wifi_IWifi_default"/>
+    <option name="compatibility:include-filter" value="VtsHalWifiStaIfaceTargetTest WifiTest/WifiStaIfaceAidlTest#GetFeatureSet/0_android_hardware_wifi_IWifi_default"/>
     <option name="compatibility:include-filter" value="VtsHalWifiStaIfaceTargetTest WifiTest/WifiStaIfaceAidlTest#GetLinkLayerStats/0_android_hardware_wifi_IWifi_default"/>
-    <option name="compatibility:include-filter" value="VtsHalWifiStaIfaceTargetTest WifiTest/WifiStaIfaceAidlTest#TwtSessionSetup/0_android_hardware_wifi_IWifi_default"/>
     <!-- VtsHalWifiSupplicantP2pNetworkTargetTest -->
     <option name="compatibility:include-filter" value="VtsHalWifiSupplicantP2pNetworkTargetTest Supplicant/SupplicantP2pNetworkAidlTest#GetClientList/0_android_hardware_wifi_supplicant_ISupplicant_default"/>
     <option name="compatibility:include-filter" value="VtsHalWifiSupplicantP2pNetworkTargetTest Supplicant/SupplicantP2pNetworkAidlTest#IsCurrent/0_android_hardware_wifi_supplicant_ISupplicant_default"/>
@@ -826,54 +872,161 @@
     <option name="compatibility:include-filter" value="binderSafeInterfaceTest SafeInterfaceTest#TestIncrementNativeHandle"/>
     <option name="compatibility:include-filter" value="binderSafeInterfaceTest SafeInterfaceTest#TestIncrementUint64"/>
     <!-- binderStabilityIntegrationTest -->
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/103__app_interaction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/104__app_lock"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/111__app_interaction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/112__app_interaction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/112__app_lock"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/113__app_lock"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/114__app_interaction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/115__app_interaction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/115__app_lock"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/116__app_interaction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/116__app_lock"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/117__app_lock"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/117__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/119__app_interaction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/120__app_lock"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/120__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/121__content_restriction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/136__clock_manager"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/137__clock_manager"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/140__clock_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/136__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/138__clock_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/139__clock_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/140__com_google_edgetpu_tachyon_IComputeService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/142__content_restriction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/144__content_restriction"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/145__content_restriction"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/148__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/145__com_google_edgetpu_tachyon_IComputeService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/146__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/147__content_restriction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/155__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/159__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/160__content_restriction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/160__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/161__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/162__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/163__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/164__content_restriction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/164__hid_permission"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/167__content_restriction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/172__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/178__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/179__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/180__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/185__hid_permission"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/187__hid_permission"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/188__hid_permission"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/191__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/189__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/190__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/194__keychain_manager"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/199__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/201__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/203__hid_permission"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/203__keychain_manager"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/204__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/204__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/204__multisensory_manager"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/204__multiuser_compliance_logger"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/207__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/205__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/205__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/205__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/206__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/206__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/208__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/211__hid_permission"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/211__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/212__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/212__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/213__multiuser_compliance_logger"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/215__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/219__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/220__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/221__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/222__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/224__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/226__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/227__keychain_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/227__multiuser_compliance_logger"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/233__multisensory_manager"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/234__multisensory_manager"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/234__multiuser_compliance_logger"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/235__multiuser_compliance_logger"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/237__multisensory_manager"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/238__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/235__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/236__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/236__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/237__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/237__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/246__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/247__multisensory_manager"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/247__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/247__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/248__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/251__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/252__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/252__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/253__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/253__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/254__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/254__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/255__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/256__multisensory_manager"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/256__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/257__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/259__multiuser_compliance_logger"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/260__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/268__power_attribution"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/269__power_attribution"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/270__power_attribution"/>
-    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/273__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/270__ot_daemon"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/271__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/272__ot_daemon"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/273__ot_daemon"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/275__ot_daemon"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/275__pcc_sandbox_native"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/276__pcc_sandbox_native"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/282__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/286__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/287__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/288__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/289__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/291__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/292__power_attribution"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/294__power_attribution"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/299__trust_token"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/301__trust_token"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/312__vendor_google_plat_security_ISecureTimestamp_default"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/313__vendor_google_plat_security_ITrustyDecrypt_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/314__vendor_google_plat_security_ISecureTimestamp_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/315__vendor_google_plat_security_ITrustyDecrypt_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/340__vendor_google_plat_security_ITrustyDecrypt_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/350__thread_network"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/352__thread_network"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/353__thread_network"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/355__thread_network"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/355__trust_token"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/356__trust_token"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/357__trust_token"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/359__trust_token"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/360__trust_token"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/362__trust_token"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/368__vendor_google_ambience_hub_IAmbienceHubConsumerManager_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/369__vendor_google_ambience_hub_IAmbienceHubProducerManager_default"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/52__android_hardware_security_timestamp_ITimeStamper_default"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/63__android_se_omapi_ISecureElementService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/64__android_se_omapi_ISecureElementService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/65__android_se_omapi_ISecureElementService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/67__android_hardware_security_timestamp_ITimeStamper_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/72__android_hardware_security_timestamp_ITimeStamper_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/78__android_se_omapi_ISecureElementService_default"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/82__app_interaction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/83__app_interaction"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/83__app_lock"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/84__android_se_omapi_ISecureElementService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/84__app_interaction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/84__app_lock"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/85__app_lock"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/92__android_se_omapi_ISecureElementService_default"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/93__android_se_omapi_ISecureElementService_default"/>
     <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/95__android_se_omapi_ISecureElementService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/96__android_se_omapi_ISecureElementService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/97__android_se_omapi_ISecureElementService_default"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/97__app_interaction"/>
+    <option name="compatibility:include-filter" value="binderStabilityIntegrationTest RegisteredServices/BinderStabilityIntegrationTest#ExpectedStabilityForItsPartition/98__app_lock"/>
     <!-- elf_alignment_test -->
     <option name="compatibility:include-filter" value="elf_alignment_test ElfTestPartitionsAligned/ElfAlignmentTest#VerifyLoadSegmentAlignment/5"/>
     <!-- fiemap_writer_test -->
@@ -881,6 +1034,7 @@
     <!-- fmq_test -->
     <option name="compatibility:include-filter" value="fmq_test __main__.TestFmq#test_rust64_to_64"/>
     <!-- hidl_test_java -->
+    <option name="compatibility:include-filter" value="hidl_test_java __main__.TestHidlJava#test_java_to_32"/>
     <option name="compatibility:include-filter" value="hidl_test_java __main__.TestHidlJava#test_java_to_java"/>
     <!-- keystore2_client_tests -->
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#attest_key::keystore2_attest_ec_key_success"/>
@@ -899,10 +1053,8 @@
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#authorizations::keystore2_gen_key_auth_usage_count_limit_one"/>
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#authorizations::keystore2_op_auth_invalid_app_data_app_id_test_fail"/>
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#device_unique_attestation::keystore2_device_unique_attest_rsa_attest_id_manufacturer"/>
-    <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#device_unique_attestation::keystore2_gen_ec_key_device_unique_attest_with_strongbox_sec_level_test_success"/>
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#device_unique_attestation::keystore2_gen_rsa_key_device_unique_attest_with_strongbox_sec_level_test_success"/>
-    <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#mldsa::test_mldsa_import_sign_with_variant_tag"/>
-    <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#mldsa::test_mldsa_import_sign_without_variant_tag"/>
+    <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#mldsa::test_mldsa_generate_attested"/>
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#rsa_key::encrypt_key_oaep_md5_sha512_4096"/>
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#rsa_key::encrypt_key_oaep_sha224_no_mgf_4096"/>
     <option name="compatibility:include-filter" value="keystore2_client_tests keystore2_client_tests#rsa_key::encrypt_key_oaep_sha256_sha224_4096"/>
@@ -929,7 +1081,7 @@
     <!-- vts_kernel_net_tests -->
     <option name="compatibility:include-filter" value="vts_kernel_net_tests anycast_test.AnycastTest#testAnycastNetdeviceUnregister"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests bpf_test.BpfCgroupTest#testCgroupSocketCreateBlock"/>
-    <option name="compatibility:include-filter" value="vts_kernel_net_tests bpf_test.BpfTest#testKtimeGetNsApache2"/>
+    <option name="compatibility:include-filter" value="vts_kernel_net_tests bpf_test.BpfTest#testGetSocketCookie"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests csocket_test.CsocketTest#testRecvfrom"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests cstruct_test.CstructTest#testCstructOffset"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests kernel_feature_test.KernelFeatureTest#testIsGSI"/>
@@ -944,7 +1096,7 @@
     <option name="compatibility:include-filter" value="vts_kernel_net_tests multinetwork_test.RulesTest#testRuleDeletionMatchesTable"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests multinetwork_test.TCPAcceptTest#testBasicTCP"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests multinetwork_test.UidRoutingTest#testChangeFdAttributes"/>
-    <option name="compatibility:include-filter" value="vts_kernel_net_tests neighbour_test.NeighbourTest#testReconfigureDuringProbing"/>
+    <option name="compatibility:include-filter" value="vts_kernel_net_tests neighbour_test.NeighbourTest#testIsRouterFlag"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests netlink_test.NetlinkTest#testGetConstantName"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests nf_test.NetilterRejectTargetTest#testRejectTcp4"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests parameterization_test.ParmeterizationTest#testDummyFunc_1_3_5"/>
@@ -972,19 +1124,19 @@
     <option name="compatibility:include-filter" value="vts_kernel_net_tests tcp_repair_test.TcpRepairTest#testGetSequenceNumber"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_algorithm_test.XfrmAlgorithmTest#testSocketPolicySimple_cbc-aes_192_hmac-sha256_256_128_IPv4_UDP"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_algorithm_test.XfrmAlgorithmTest#testSocketPolicySimple_cbc-aes_256_hmac-sha384_384_384_IPv4_UDP"/>
+    <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_test.XfrmFunctionalTest#testFlush"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_test.XfrmFunctionalTest#testIPv6UDPEncapRecvTransport"/>
-    <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_test.XfrmFunctionalTest#testUdpEncapRekey"/>
-    <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_test.XfrmOutputMarkTest#testTunnelModeOutputInvalidMarkIPv4"/>
+    <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_test.XfrmOutputMarkTest#testTunnelModeOutputMarkAttributes"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmAddDeleteVtiTest#testAddVti"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmAddDeleteXfrmInterfaceTest#testAddXfrmInterface"/>
-    <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmInterfaceMigrateTest#testMigrateXfrmIntfIcmp_IPv6_in_IPv6_to_outer_IPv4"/>
+    <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmInterfaceMigrateTest#testMigrateXfrmIntfIcmp_IPv6_in_IPv4_to_outer_IPv4"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmInterfaceTest#testXfrmIntfEncryptionWithIcmp_IPv4_in_IPv4"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmTunnelTest#testTunnelInput_IPv4_in_IPv4"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmTunnelTest#testTunnelOutputNoSetMark_IPv6_in_IPv4"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmVtiTest#testVtiEncryptionWithIcmp_IPv6_in_IPv6"/>
     <option name="compatibility:include-filter" value="vts_kernel_net_tests xfrm_tunnel_test.XfrmVtiTest#testVtiInput_IPv6_in_IPv6"/>
     <!-- vts_kernel_proc_file_api_test -->
-    <option name="compatibility:include-filter" value="vts_kernel_proc_file_api_test __main__.VtsKernelProcFileApiTest#test_ProcVersionTest"/>
+    <option name="compatibility:include-filter" value="vts_kernel_proc_file_api_test __main__.VtsKernelProcFileApiTest#test_ProcVmallocInfoTest"/>
     <option name="compatibility:include-filter" value="vts_kernel_proc_file_api_test __main__.VtsKernelProcFileApiTest#test_ProcVmstat"/>
     <option name="compatibility:include-filter" value="vts_kernel_proc_file_api_test __main__.VtsKernelProcFileApiTest#test_ProcZoneInfoTest"/>
     <!-- vts_kernel_proc_sysrq_trigger_test -->
@@ -1038,6 +1190,21 @@
     <option name="compatibility:include-filter" value="vts_libsnapshot_test SnapshotUpdateTest#SpaceSwapUpdate"/>
     <option name="compatibility:include-filter" value="vts_libsnapshot_test SnapshotUpdateTest#SuperOtaMetadataTest"/>
     <option name="compatibility:include-filter" value="vts_libsnapshot_test SnapshotUpdateTest#TestRollback"/>
+    <!-- vts_linux_kselftest_arm_32 -->
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 binderfs_arm_32#binderfs_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 capabilities_test_execve_arm_32#capabilities_test_execve_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 cpu_hotplug_cpu_on_off_test_arm_32#cpu_hotplug_cpu_on_off_test_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 futex_functional_run.sh_arm_32#futex_functional_run.sh_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 kcmp_kcmp_test_arm_32#kcmp_kcmp_test_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 mm_mremap_dontunmap_arm_32#mm_mremap_dontunmap_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 mm_uffd_unit_tests_arm_32#mm_uffd_unit_tests_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 net_reuseaddr_conflict_arm_32#net_reuseaddr_conflict_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 net_socket_arm_32#net_socket_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 size_get_size_arm_32#size_get_size_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 splice_default_file_splice_read.sh_arm_32#splice_default_file_splice_read.sh_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 timers_set_tai_arm_32#timers_set_tai_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 timers_set_timer_lat_arm_32#timers_set_timer_lat_arm_32"/>
+    <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_32 timers_valid_adjtimex_arm_32#timers_valid_adjtimex_arm_32"/>
     <!-- vts_linux_kselftest_arm_64 -->
     <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_64 binderfs_arm_64#binderfs_arm_64"/>
     <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_64 breakpoints_breakpoint_test_arm64_arm_64#breakpoints_breakpoint_test_arm64_arm_64"/>
@@ -1068,28 +1235,215 @@
     <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_64 vDSO_kselftest_vdso_test_abi_arm_64#vDSO_kselftest_vdso_test_abi_arm_64"/>
     <option name="compatibility:include-filter" value="vts_linux_kselftest_arm_64 vDSO_kselftest_vdso_test_gettimeofday_arm_64#vDSO_kselftest_vdso_test_gettimeofday_arm_64"/>
     <!-- vts_linux_kselftest_x86_64 -->
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 binderfs_x86_64#binderfs_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 capabilities_test_execve_x86_64#capabilities_test_execve_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 cpu_hotplug_cpu_on_off_test_x86_64#cpu_hotplug_cpu_on_off_test_x86_64"/>
     <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 futex_functional_run.sh_x86_64#futex_functional_run.sh_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 kcmp_kcmp_test_x86_64#kcmp_kcmp_test_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 mm_mremap_dontunmap_x86_64#mm_mremap_dontunmap_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 net_psock_tpacket_x86_64#net_psock_tpacket_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 net_reuseaddr_conflict_x86_64#net_reuseaddr_conflict_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 net_socket_x86_64#net_socket_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 ptrace_peeksiginfo_x86_64#ptrace_peeksiginfo_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 size_get_size_x86_64#size_get_size_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 splice_default_file_splice_read.sh_x86_64#splice_default_file_splice_read.sh_x86_64"/>
     <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 timers_posix_timers_x86_64#timers_posix_timers_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 timers_set_tai_x86_64#timers_set_tai_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 timers_valid_adjtimex_x86_64#timers_valid_adjtimex_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 vDSO_kselftest_vdso_test_abi_x86_64#vDSO_kselftest_vdso_test_abi_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 vDSO_kselftest_vdso_test_getcpu_x86_64#vDSO_kselftest_vdso_test_getcpu_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 vDSO_kselftest_vdso_test_gettimeofday_x86_64#vDSO_kselftest_vdso_test_gettimeofday_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 x86_check_initial_reg_state_x86_64#x86_check_initial_reg_state_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 x86_single_step_syscall_x86_64#x86_single_step_syscall_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 x86_syscall_nt_x86_64#x86_syscall_nt_x86_64"/>
-    <option name="compatibility:include-filter" value="vts_linux_kselftest_x86_64 x86_test_mremap_vdso_x86_64#x86_test_mremap_vdso_x86_64"/>
+    <!-- vts_ltp_test_arm -->
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.clock_gettime03_32bit#containers.clock_gettime03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.clock_nanosleep03_32bit#containers.clock_nanosleep03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.sysinfo03_32bit#containers.sysinfo03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.timens01_32bit#containers.timens01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.timerfd04_32bit#containers.timerfd04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.utsname01_32bit#containers.utsname01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.utsname02_32bit#containers.utsname02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.utsname03_clone_32bit#containers.utsname03_clone_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.utsname03_unshare_32bit#containers.utsname03_unshare_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.utsname04_clone_32bit#containers.utsname04_clone_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm containers.utsname04_unshare_32bit#containers.utsname04_unshare_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm controllers.cgroup_core03_32bit#controllers.cgroup_core03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm controllers.memcg_test_3_32bit#controllers.memcg_test_3_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm controllers.memcontrol01_32bit#controllers.memcontrol01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm controllers.memcontrol02_32bit#controllers.memcontrol02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2012-0957_32bit#cve.cve-2012-0957_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2016-10044_32bit#cve.cve-2016-10044_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2016-4997_32bit#cve.cve-2016-4997_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2016-7042_32bit#cve.cve-2016-7042_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2016-9604_32bit#cve.cve-2016-9604_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2016-9793_32bit#cve.cve-2016-9793_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-12192_32bit#cve.cve-2017-12192_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-12193_32bit#cve.cve-2017-12193_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-15274_32bit#cve.cve-2017-15274_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-16995_32bit#cve.cve-2017-16995_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-17807_32bit#cve.cve-2017-17807_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-18344_32bit#cve.cve-2017-18344_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-2618_32bit#cve.cve-2017-2618_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-6951_32bit#cve.cve-2017-6951_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-7308_32bit#cve.cve-2017-7308_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2017-7472_32bit#cve.cve-2017-7472_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2018-1000001_32bit#cve.cve-2018-1000001_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2018-11508_32bit#cve.cve-2018-11508_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2018-12896_32bit#cve.cve-2018-12896_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2018-18445_32bit#cve.cve-2018-18445_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2018-6927_32bit#cve.cve-2018-6927_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2018-9568_32bit#cve.cve-2018-9568_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2020-29373_32bit#cve.cve-2020-29373_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2021-4034_32bit#cve.cve-2021-4034_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2022-0847_32bit#cve.cve-2022-0847_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm cve.cve-2025-38236_32bit#cve.cve-2025-38236_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio01_32bit#dio.dio01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio02_32bit#dio.dio02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio03_32bit#dio.dio03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio05_32bit#dio.dio05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio06_32bit#dio.dio06_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio07_32bit#dio.dio07_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio08_32bit#dio.dio08_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio09_32bit#dio.dio09_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm dio.dio24_32bit#dio.dio24_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.ftest02_32bit#fs.ftest02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.ftest06_32bit#fs.ftest06_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.inode01_32bit#fs.inode01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.openfile01_32bit#fs.openfile01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.stream01_32bit#fs.stream01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.stream02_32bit#fs.stream02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.stream03_32bit#fs.stream03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.stream04_32bit#fs.stream04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.stream05_32bit#fs.stream05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs.writetest01_32bit#fs.writetest01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms01_32bit#fs_perms_simple.fs_perms01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms02_32bit#fs_perms_simple.fs_perms02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms03_32bit#fs_perms_simple.fs_perms03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms04_32bit#fs_perms_simple.fs_perms04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms05_32bit#fs_perms_simple.fs_perms05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms06_32bit#fs_perms_simple.fs_perms06_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms07_32bit#fs_perms_simple.fs_perms07_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms08_32bit#fs_perms_simple.fs_perms08_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms09_32bit#fs_perms_simple.fs_perms09_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms10_32bit#fs_perms_simple.fs_perms10_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms11_32bit#fs_perms_simple.fs_perms11_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms12_32bit#fs_perms_simple.fs_perms12_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms13_32bit#fs_perms_simple.fs_perms13_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms14_32bit#fs_perms_simple.fs_perms14_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms15_32bit#fs_perms_simple.fs_perms15_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms16_32bit#fs_perms_simple.fs_perms16_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms17_32bit#fs_perms_simple.fs_perms17_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm fs_perms_simple.fs_perms18_32bit#fs_perms_simple.fs_perms18_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm input.input04_32bit#input.input04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm math.abs01_32bit#math.abs01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm math.atof01_32bit#math.atof01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm math.fptest01_32bit#math.fptest01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm math.fptest02_32bit#math.fptest02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm math.nextafter01_32bit#math.nextafter01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.data_space_32bit#mm.data_space_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mem02_32bit#mm.mem02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmap10_1_32bit#mm.mmap10_1_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmap10_32bit#mm.mmap10_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmap21_01_32bit#mm.mmap21_01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmap21_02_32bit#mm.mmap21_02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmapstress02_32bit#mm.mmapstress02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmapstress03_32bit#mm.mmapstress03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmapstress04_32bit#mm.mmapstress04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmapstress05_32bit#mm.mmapstress05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mmapstress07_32bit#mm.mmapstress07_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.mtest06_2_32bit#mm.mtest06_2_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.stack_space_32bit#mm.stack_space_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm mm.vma01_32bit#mm.vma01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.ptem01_32bit#pty.ptem01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.ptem02_32bit#pty.ptem02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.ptem03_32bit#pty.ptem03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.ptem04_32bit#pty.ptem04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.ptem05_32bit#pty.ptem05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.ptem06_32bit#pty.ptem06_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.pty01_32bit#pty.pty01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.pty02_32bit#pty.pty02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm pty.pty08_32bit#pty.pty08_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm sched.pth_str01_32bit#sched.pth_str01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm sched.pth_str02_32bit#sched.pth_str02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm sched.pth_str03_32bit#sched.pth_str03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm sched.time-schedule01_32bit#sched.time-schedule01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.abort01_32bit#syscalls.abort01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.accept01_32bit#syscalls.accept01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.accept03_32bit#syscalls.accept03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.accept4_01_32bit#syscalls.accept4_01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.access01_32bit#syscalls.access01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.access02_32bit#syscalls.access02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.access03_32bit#syscalls.access03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.add_key01_32bit#syscalls.add_key01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.add_key03_32bit#syscalls.add_key03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.adjtimex01_32bit#syscalls.adjtimex01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.adjtimex02_32bit#syscalls.adjtimex02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.adjtimex03_32bit#syscalls.adjtimex03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.alarm03_32bit#syscalls.alarm03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bind01_32bit#syscalls.bind01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bind02_32bit#syscalls.bind02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bind03_32bit#syscalls.bind03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bind04_32bit#syscalls.bind04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bind05_32bit#syscalls.bind05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bpf_map01_32bit#syscalls.bpf_map01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bpf_prog01_32bit#syscalls.bpf_prog01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bpf_prog03_32bit#syscalls.bpf_prog03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bpf_prog04_32bit#syscalls.bpf_prog04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.bpf_prog05_32bit#syscalls.bpf_prog05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.brk01_32bit#syscalls.brk01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.brk02_32bit#syscalls.brk02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.capget01_32bit#syscalls.capget01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.capget02_32bit#syscalls.capget02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.capset01_32bit#syscalls.capset01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.capset02_32bit#syscalls.capset02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.capset03_32bit#syscalls.capset03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.capset04_32bit#syscalls.capset04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chdir02_32bit#syscalls.chdir02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chdir04_32bit#syscalls.chdir04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chmod01_32bit#syscalls.chmod01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chmod03_32bit#syscalls.chmod03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chmod05_32bit#syscalls.chmod05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chmod07_32bit#syscalls.chmod07_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chmod08_32bit#syscalls.chmod08_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown01_16_32bit#syscalls.chown01_16_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown01_32bit#syscalls.chown01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown02_16_32bit#syscalls.chown02_16_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown02_32bit#syscalls.chown02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown03_16_32bit#syscalls.chown03_16_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown03_32bit#syscalls.chown03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown05_16_32bit#syscalls.chown05_16_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chown05_32bit#syscalls.chown05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chroot01_32bit#syscalls.chroot01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chroot02_32bit#syscalls.chroot02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chroot03_32bit#syscalls.chroot03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.chroot04_32bit#syscalls.chroot04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_adjtime01_32bit#syscalls.clock_adjtime01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_adjtime02_32bit#syscalls.clock_adjtime02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_getres01_32bit#syscalls.clock_getres01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_gettime01_32bit#syscalls.clock_gettime01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_gettime02_32bit#syscalls.clock_gettime02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_gettime03_32bit#syscalls.clock_gettime03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_gettime04_32bit#syscalls.clock_gettime04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_nanosleep01_32bit#syscalls.clock_nanosleep01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_nanosleep02_32bit#syscalls.clock_nanosleep02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_nanosleep03_32bit#syscalls.clock_nanosleep03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_nanosleep04_32bit#syscalls.clock_nanosleep04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_settime01_32bit#syscalls.clock_settime01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clock_settime02_32bit#syscalls.clock_settime02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone01_32bit#syscalls.clone01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone02_32bit#syscalls.clone02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone03_32bit#syscalls.clone03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone04_32bit#syscalls.clone04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone05_32bit#syscalls.clone05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone06_32bit#syscalls.clone06_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone07_32bit#syscalls.clone07_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone08_32bit#syscalls.clone08_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone09_32bit#syscalls.clone09_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.clone303_32bit#syscalls.clone303_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.close01_32bit#syscalls.close01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.close02_32bit#syscalls.close02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.close_range02_32bit#syscalls.close_range02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.connect01_32bit#syscalls.connect01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.creat01_32bit#syscalls.creat01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.creat03_32bit#syscalls.creat03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.creat04_32bit#syscalls.creat04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.creat07_32bit#syscalls.creat07_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.creat08_32bit#syscalls.creat08_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.delete_module02_32bit#syscalls.delete_module02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.epoll_wait02_32bit#syscalls.epoll_wait02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.futex_wait05_32bit#syscalls.futex_wait05_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.io_uring03_32bit#syscalls.io_uring03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.leapsec01_32bit#syscalls.leapsec01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.madvise09_32bit#syscalls.madvise09_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.mremap07_32bit#syscalls.mremap07_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.nanosleep01_32bit#syscalls.nanosleep01_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.poll02_32bit#syscalls.poll02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.poll03_32bit#syscalls.poll03_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.poll04_32bit#syscalls.poll04_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.select02_32bit#syscalls.select02_32bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm syscalls.umount2_02_32bit#syscalls.umount2_02_32bit"/>
     <!-- vts_ltp_test_arm_64 -->
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 containers.clock_gettime03_64bit#containers.clock_gettime03_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 controllers.cgroup_core03_64bit#controllers.cgroup_core03_64bit"/>
@@ -1100,7 +1454,6 @@
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 cve.cve-2015-7550_64bit#cve.cve-2015-7550_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 cve.cve-2016-7117_64bit#cve.cve-2016-7117_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 cve.cve-2017-10661_64bit#cve.cve-2017-10661_64bit"/>
-    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 cve.cve-2017-17052_64bit#cve.cve-2017-17052_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 cve.cve-2017-2671_64bit#cve.cve-2017-2671_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 cve.cve-2018-12896_64bit#cve.cve-2018-12896_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 cve.cve-2018-9568_64bit#cve.cve-2018-9568_64bit"/>
@@ -1165,7 +1518,6 @@
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.fchown02_64bit#syscalls.fchown02_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.fcntl04_64bit#syscalls.fcntl04_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.fcntl36_64_64bit#syscalls.fcntl36_64_64bit"/>
-    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.fcntl36_64bit#syscalls.fcntl36_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.flistxattr01_64bit#syscalls.flistxattr01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.flock04_64bit#syscalls.flock04_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.fsetxattr01_64bit#syscalls.fsetxattr01_64bit"/>
@@ -1175,6 +1527,8 @@
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.getdents01_64bit#syscalls.getdents01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.getrlimit02_64bit#syscalls.getrlimit02_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.gettimeofday02_64bit#syscalls.gettimeofday02_64bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.inotify03_64bit#syscalls.inotify03_64bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.inotify11_64bit#syscalls.inotify11_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.io_submit04_64bit#syscalls.io_submit04_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.io_uring03_64bit#syscalls.io_uring03_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.ioctl_fiemap01_64bit#syscalls.ioctl_fiemap01_64bit"/>
@@ -1250,7 +1604,6 @@
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.poll03_64bit#syscalls.poll03_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.poll04_64bit#syscalls.poll04_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.prctl09_64bit#syscalls.prctl09_64bit"/>
-    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.recvmmsg01_64bit#syscalls.recvmmsg01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.remap_file_pages02_64bit#syscalls.remap_file_pages02_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.rename04_64bit#syscalls.rename04_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.rename11_64bit#syscalls.rename11_64bit"/>
@@ -1258,14 +1611,11 @@
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.renameat01_64bit#syscalls.renameat01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.sched_get_priority_max02_64bit#syscalls.sched_get_priority_max02_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.select02_64bit#syscalls.select02_64bit"/>
-    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.send02_64bit#syscalls.send02_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.sendfile02_64bit#syscalls.sendfile02_64bit"/>
-    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.sendmmsg01_64bit#syscalls.sendmmsg01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.setgroups03_64bit#syscalls.setgroups03_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.setpriority01_64bit#syscalls.setpriority01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.setresuid01_64bit#syscalls.setresuid01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.setxattr01_64bit#syscalls.setxattr01_64bit"/>
-    <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.sockioctl01_64bit#syscalls.sockioctl01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.stat04_64_64bit#syscalls.stat04_64_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.statmount07_64bit#syscalls.statmount07_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.statx12_64bit#syscalls.statx12_64bit"/>
@@ -1285,8 +1635,12 @@
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 syscalls.waitpid10_64bit#syscalls.waitpid10_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_arm_64 tracing.ftrace_regression02_64bit#tracing.ftrace_regression02_64bit"/>
     <!-- vts_ltp_test_x86_64 -->
+    <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 controllers.memcontrol02_64bit#controllers.memcontrol02_64bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 controllers.pids_6_1_64bit#controllers.pids_6_1_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 mm.mtest06_3_64bit#mm.mtest06_3_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 pty.pty01_64bit#pty.pty01_64bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 syscalls.fgetxattr01_64bit#syscalls.fgetxattr01_64bit"/>
+    <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 syscalls.fstatfs01_64bit#syscalls.fstatfs01_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 syscalls.io_submit04_64bit#syscalls.io_submit04_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 syscalls.io_uring03_64bit#syscalls.io_uring03_64bit"/>
     <option name="compatibility:include-filter" value="vts_ltp_test_x86_64 syscalls.mremap07_64bit#syscalls.mremap07_64bit"/>
@@ -1315,6 +1669,7 @@
     <option name="compatibility:include-filter" value="vts_treble_vintf_framework_test SystemVendorTest#KernelCompatibility"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_framework_test SystemVendorTest#VendorFrameworkCompatibility"/>
     <!-- vts_treble_vintf_vendor_test -->
+    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/android_hardware_graphics_composer3_IComposer_default__V6"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/android_hardware_security_keymint_IKeyMintDevice_default__V5"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/android_hardware_security_keymint_IRemotelyProvisionedComponent_default__V3"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/android_hardware_security_secureclock_ISecureClock_default__V1"/>
@@ -1322,8 +1677,8 @@
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/android_hardware_vibrator_IVibratorManager_default__V5"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/android_hardware_vibrator_IVibrator_default__V5"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/com_google_hardware_pixel_display_IDisplay_default__V23"/>
+    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/com_google_hardware_pixel_display_IDisplay_secondary__V23"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/vendor_google_whitechapel_audio_extension_IAudioExtension_default__V9"/>
-    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/vendor_google_wireless__charger_IWirelessCharger_default__V8"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#ExpectedUpdatableViaSystemHals/vendor_google_wireless__charger_service_IWlcService_default__V3"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_audio_core_IConfig_default__V4"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_audio_core_IModule_bluetooth__V4"/>
@@ -1343,6 +1698,7 @@
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_gnss_IGnss_default__V7"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_graphics_allocator_IAllocator_default__V3"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_graphics_composer3_IComposer_default__V5"/>
+    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_graphics_composer3_IComposer_default__V6"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_health_IHealth_default__V5"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_light_ILights_default__V3"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_motioncontext_IMotionContext_default__V1"/>
@@ -1366,16 +1722,18 @@
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_vibrator_IVibrator_default__V5"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_wifi_IWifi_default__V4"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/android_hardware_wifi_supplicant_ISupplicant_default__V5"/>
+    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/com_google_hardware_biometrics_fingerprint_debug_IFingerprintDebug_default__V1"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/com_google_hardware_pixel_display_IDisplay_default__V23"/>
+    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/com_google_hardware_pixel_display_IDisplay_secondary__V23"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/vendor_google_hardware_biometrics_face_IFaceExt_default__V1"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/vendor_google_whitechapel_audio_extension_IAudioExtension_default__V9"/>
-    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/vendor_google_wireless__charger_IWirelessCharger_default__V8"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#HalIsServed/vendor_google_wireless__charger_service_IWlcService_default__V3"/>
+    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/android_hardware_graphics_composer3_IComposer_default__V6"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/android_hardware_vibrator_IVibratorManager_default__V5"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/android_hardware_vibrator_IVibrator_default__V5"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/com_google_hardware_pixel_display_IDisplay_default__V23"/>
+    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/com_google_hardware_pixel_display_IDisplay_secondary__V23"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/vendor_google_whitechapel_audio_extension_IAudioExtension_default__V9"/>
-    <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/vendor_google_wireless__charger_IWirelessCharger_default__V8"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifest/SingleAidlTest#NoExclusiveToVmHalExistIfTrustedVmDisabled/vendor_google_wireless__charger_service_IWlcService_default__V3"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test DeviceManifestTest#GatekeeperHal"/>
     <option name="compatibility:include-filter" value="vts_treble_vintf_vendor_test FrameworkSupportTest#VendorApiLevel"/>
@@ -1385,7 +1743,7 @@
     <!-- vts_vndk_files_test -->
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm32"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm64"/>
-    <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInVendor32"/>
+    <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testVndkCoreDirectory64"/>
     <!-- Exclude the failing tests in UpdatableSystemFontTest -->
     <option name="compatibility:exclude-filter" value="UpdatableSystemFontTest com.android.updatablesystemfont.UpdatableSystemFontTest#fdLeakTest"/>
     <!-- Exclude the failing tests in VtsHalOmapiSeServiceV1_TargetTest -->

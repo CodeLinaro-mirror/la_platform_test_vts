@@ -25,6 +25,10 @@
         <option name="enable-experimental-device-baseline-setters" value="disable_os_auto_update" />
     </system_checker>
 
+    <!-- Run GSI validation before other setup/tests -->
+    <target_preparer class="com.android.tradefed.targetprep.GsiValidityPreparer" />
+
+
     <target_preparer class="com.android.tradefed.targetprep.RunCommandTargetPreparer">
         <option name="run-command" value="settings put global verifier_engprod 1" />
         <option name="teardown-command" value="settings put global verifier_engprod 0"/>

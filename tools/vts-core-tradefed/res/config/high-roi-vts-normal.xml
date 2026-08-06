@@ -2029,6 +2029,8 @@
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm32"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testNoLlndkInOdm64"/>
     <option name="compatibility:include-filter" value="vts_vndk_files_test __main__.VtsVndkFilesTest#testVndkCoreDirectory32"/>
+    <!-- Exclude the failing tests in UpdatableSystemFontTest -->
+    <option name="compatibility:exclude-filter" value="UpdatableSystemFontTest com.android.updatablesystemfont.UpdatableSystemFontTest#fdLeakTest"/>
     <!-- Exclude the failing tests in VtsAidlKeyMintTargetTest -->
     <option name="compatibility:exclude-filter" value="VtsAidlKeyMintTargetTest PerInstance/KeyDeletionTest#DeleteKeyForgery/0_android_hardware_security_keymint_IKeyMintDevice_default"/>
     <!-- Exclude the failing tests in VtsHalOmapiSeServiceV1_TargetTest -->

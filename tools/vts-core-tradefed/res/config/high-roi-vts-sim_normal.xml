@@ -18,12 +18,4 @@
     <!-- VtsHalRadioTargetTest -->
     <option name="compatibility:include-filter" value="VtsHalRadioTargetTest PerInstance/RadioConfigTest#checkPortInfoExistsAndPortActive/0_android_hardware_radio_config_IRadioConfig_default"/>
     <option name="compatibility:include-filter" value="VtsHalRadioTargetTest PerInstance/RadioConfigTest#setPreferredDataModem/0_android_hardware_radio_config_IRadioConfig_default"/>
-    <!-- VtsHalRadioV1_1TargetTest -->
-    <option name="compatibility:include-filter" value="VtsHalRadioV1_1TargetTest PerInstance/RadioHidlTest_v1_1#startKeepalive/0_slot1"/>
-    <!-- VtsHalRadioV1_2TargetTest -->
-    <option name="compatibility:include-filter" value="VtsHalRadioV1_2TargetTest PerInstance/RadioHidlTest_v1_2#getVoiceRegistrationState/0_slot1"/>
-    <option name="compatibility:include-filter" value="VtsHalRadioV1_2TargetTest PerInstance/RadioHidlTest_v1_2#setSignalStrengthReportingCriteria_Utran/0_slot1"/>
-    <!-- VtsHalRadioV1_4TargetTest -->
-    <option name="compatibility:include-filter" value="VtsHalRadioV1_4TargetTest PerInstance/RadioHidlTest_v1_4#startNetworkScan_InvalidInterval1/0_slot1"/>
-    <option name="compatibility:include-filter" value="VtsHalRadioV1_4TargetTest PerInstance/RadioHidlTest_v1_4#startNetworkScan_InvalidMaxSearchTime2/0_slot1"/>
 </configuration>

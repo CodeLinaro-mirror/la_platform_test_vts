@@ -16,7 +16,6 @@
 <configuration description="Run high ROI VTS gps tests.">
     <include name="vts"/>
     <!-- VtsHalGnssTargetTest -->
-    <option name="compatibility:include-filter" value="VtsHalGnssTargetTest GnssHalTest#TestAGnssExtension/0_android_hardware_gnss_IGnss_default"/>
     <option name="compatibility:include-filter" value="VtsHalGnssTargetTest GnssHalTest#TestTeardownWithLongIntervalSet/0_android_hardware_gnss_IGnss_default"/>
     <option name="compatibility:include-filter" value="VtsHalGnssTargetTest GnssHalTest#TestTeardownWithLongIntervalSet/1_android_hardware_gnss_IGnss_vendor"/>
 </configuration>

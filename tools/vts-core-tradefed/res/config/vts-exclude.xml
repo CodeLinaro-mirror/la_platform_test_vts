@@ -37,4 +37,14 @@
     <!-- b/366152596: Exclude useAfterClose test cases -->
     <option name="compatibility:exclude-filter" value="VtsHalAudioEffectV* *UseAfterClose_1*"/>
 
+    <!-- b/495604417: Exclude NPU IScheduling tests due to issues with GSI -->
+    <option name="compatibility:exclude-filter" value="VtsHalNpuSchedulingTargetTest *RunInference*"/>
+    
+    <!-- b/541175525: Exclude relaxed Softmax tests due to deprecated compiler support -->
+    <option name="compatibility:exclude-filter" value="VtsHalNeuralnetworksTargetTest TestGenerated/GeneratedTest#Test/android_hardware_neuralnetworks_IDevice_google_edgetpu_log_softmax_relaxed_2" />
+    <option name="compatibility:exclude-filter" value="VtsHalNeuralnetworksTargetTest TestGenerated/MemoryDomainTest#Test/android_hardware_neuralnetworks_IDevice_google_edgetpu_log_softmax_relaxed_2" />
+    <option name="compatibility:exclude-filter" value="VtsHalNeuralnetworksTargetTest TestGenerated/FencedComputeTest#Test/android_hardware_neuralnetworks_IDevice_google_edgetpu_log_softmax_relaxed_2" />
+    <option name="compatibility:exclude-filter" value="VtsHalNeuralnetworksTargetTest TestGenerated/DeadlineTest#Test/android_hardware_neuralnetworks_IDevice_google_edgetpu_log_softmax_relaxed_2" />
+    <option name="compatibility:exclude-filter" value="VtsHalNeuralnetworksTargetTest TestGenerated/ValidationTest#Test/android_hardware_neuralnetworks_IDevice_google_edgetpu_log_softmax_relaxed_2" />
+
 </configuration>

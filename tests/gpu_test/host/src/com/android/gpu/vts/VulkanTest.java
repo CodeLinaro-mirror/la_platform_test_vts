@@ -440,7 +440,9 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeTrue(mustNotBeEssentialTierChipset(getDevice()));
         assumeTrue(mustMeetFirstApiLevel37OrHigher());
         assumeTrue(
-                "Include new graphics requirements for handheld devices", isHandheld(getDevice()));
+                "Include new graphics requirements for handheld devices and automotive devices",
+                isHandheld(getDevice())
+                        || FeatureUtil.isAutomotive(getDevice()));
 
         String reLine = getRenderEngineLine();
 
@@ -508,8 +510,11 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeTrue(mustChipsetMeetGrfRequirement(getDevice(), Build.VENDOR_26Q2));
         assumeTrue(mustNotBeEssentialTierChipset(getDevice()));
         assumeTrue(mustMeetFirstApiLevel33OrHigher());
-        assumeTrue("Include new graphics requirements only for handheld and PC devices",
-                isHandheld(getDevice()) || isPC(getDevice()));
+        assumeTrue(
+                "Include new graphics requirements only for handheld, PC, and automotive devices",
+                isHandheld(getDevice())
+                        || isPC(getDevice())
+                        || FeatureUtil.isAutomotive(getDevice()));
         assumeFalse("CPU-only devices are exempt from profile requirements", hasOnlyCpuDevices());
 
         // Check for Vulkan Profiles for Android 17 (VRA17) support.
@@ -527,8 +532,11 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeTrue(mustChipsetMeetGrfRequirement(getDevice(), Build.VENDOR_26Q2));
         assumeTrue(mustNotBeEssentialTierChipset(getDevice()));
         assumeTrue(mustMeetFirstApiLevel33OrHigher());
-        assumeTrue("Include new graphics requirements only for handheld and PC devices",
-                isHandheld(getDevice()) || isPC(getDevice()));
+        assumeTrue(
+                "Include new graphics requirements only for handheld, PC and automotive devices",
+                isHandheld(getDevice())
+                        || isPC(getDevice())
+                        || FeatureUtil.isAutomotive(getDevice()));
         assumeFalse("CPU-only devices are exempt from profile requirements", hasOnlyCpuDevices());
 
         // Check for Android Vulkan Profile 2025 (AVP 2025) support.
@@ -546,8 +554,11 @@ public class VulkanTest extends BaseHostJUnit4Test {
         assumeTrue(mustChipsetMeetGrfRequirement(getDevice(), Build.VENDOR_26Q2));
         assumeTrue(mustNotBeEssentialTierChipset(getDevice()));
         assumeTrue(mustMeetFirstApiLevel33OrHigher());
-        assumeTrue("Include new graphics requirements only for handheld and PC devices",
-                isHandheld(getDevice()) || isPC(getDevice()));
+        assumeTrue(
+                "Include new graphics requirements only for handheld, PC and automotive devices",
+                isHandheld(getDevice())
+                        || isPC(getDevice())
+                        || FeatureUtil.isAutomotive(getDevice()));
 
         // Check for Vulkan 1.4 support.
         assertTrue("Device must have Vulkan support", mVulkanDevices.length > 0);

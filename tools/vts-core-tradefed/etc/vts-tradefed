@@ -113,7 +113,13 @@ for j in $(find ${VTS_ROOT}/android-vts/testcases -type f -name '*.jar'); do
     JAR_PATH=${JAR_PATH}:$j
 done
 
-TF_JVM_OPTIONS="${TF_JVM_OPTIONS} -Djdk.xml.enableExtensionFunctions=true"
+TF_JVM_OPTIONS="${TF_JVM_OPTIONS} \
+  -Djdk.xml.enableExtensionFunctions=true \
+  --add-opens=java.base/java.lang=ALL-UNNAMED \
+  --add-opens=java.base/java.lang.invoke=ALL-UNNAMED \
+  --enable-native-access=ALL-UNNAMED \
+  --sun-misc-unsafe-memory-access=allow \
+"
 
 VTS_TESTCASES=${VTS_ROOT}/android-vts/testcases/
 VTS_TESTCASES=${VTS_TESTCASES} ${JAVA_BINARY} $RDBG_FLAG ${TF_JVM_OPTIONS} -Xmx16g -XX:+HeapDumpOnOutOfMemoryError ${TRADEFED_OPTS} -cp ${JAR_PATH} -DVTS_ROOT=${VTS_ROOT} com.android.compatibility.common.tradefed.command.CompatibilityConsole "$@"

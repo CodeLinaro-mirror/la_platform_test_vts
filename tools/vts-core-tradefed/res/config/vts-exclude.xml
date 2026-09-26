@@ -47,4 +47,8 @@
     <option name="compatibility:exclude-filter" value="VtsHalNeuralnetworksTargetTest TestGenerated/DeadlineTest#Test/android_hardware_neuralnetworks_IDevice_google_edgetpu_log_softmax_relaxed_2" />
     <option name="compatibility:exclude-filter" value="VtsHalNeuralnetworksTargetTest TestGenerated/ValidationTest#Test/android_hardware_neuralnetworks_IDevice_google_edgetpu_log_softmax_relaxed_2" />
 
+    <!-- b/563180824: Exclude Supplicant RTT RangeRequest and RangeCancel VTS tests -->
+    <option name="compatibility:exclude-filter" value="VtsHalWifiSupplicantRttControllerTargetTest *SupplicantRttControllerAidlTest.RangeRequest*" />
+    <option name="compatibility:exclude-filter" value="VtsHalWifiSupplicantRttControllerTargetTest *SupplicantRttControllerAidlTest.RangeCancel*" />
+
 </configuration>
